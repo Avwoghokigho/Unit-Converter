@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="shortcut icon" href="convertica.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertica</title>
+    <meta name="description" content="Convertica is a unit converter website that converts various mass,volume,temperature,lenght and energy units">
+</head>
+<body>
+    <header>
+        <img src="convertica.png" alt="covertica" class="logo"> <h1>Convertica</h1>
+    </header>
+    <div class="container">
+        <div class="section">
+            <main>
+                <div class="og" id="og">
+                    <h1>Welcome to Convertica</h1>
+                    <p>Choose a section to continue</p>
+                </div>
+                <div class="lenght hide" id="lenght">
+                    <h2>Lenght Converter</h2>
+                    <h3>Convert</h3>
+                    <span>
+                        <input type="number" name="" id="md">
+                        <select name="alpha" id="ma">
+                            <option value="m">Metres</option>
+                            <option value="km">kilometres</option>
+                            <option value="hm">Hectometre</option>
+                            <option value="dam">Decametre</option>
+                            <option value="dm">Decimeter</option>
+                            <option value="cm">Centimetres</option>
+                            <option value="mm">Millimetres</option>
+                            <option value="micro_metre">Micrometre</option>
+                            <option value="nM">Nanometer</option>
+                            <option value="pM">Picometre</option>
+                            <option value="in">Inches</option>
+                            <option value="ft">Feet</option>
+                            <option value="yd">Yard</option>
+                            <option value="mi">Mile</option>
+                            <option value="nmi">Nautical mile</option>
+                            <option value="ftm">Fathom</option>
+                            <option value="ch">Chain</option>
+                            <option value="rd">Rod(Pole/Perch)</option>
+                            <option value="lea">League(Land)</option>
+                            <option value="ft_US">Survey foot</option>
+                            <option value="mi_US">Survey mile</option>
+                            <option value="h">Hand</option>
+                            <option value="cubit">Cubit</option>
+                            <option value="span">Span</option>
+                            <option value="passus">Pace(Roman)</option>
+                            <option value="fur">Furlong</option>
+                            <option value="AU">Austronomical Unit</option>
+                            <option value="ly">Light Year</option>
+                            <option value="pc">Parsec</option>
+                        </select>
+                        <span>to</span>
+                        <select name="beta" id="mb">
+                            <option value="m">Metres</option>
+                            <option value="km">kilometres</option>
+                            <option value="hm">Hectometre</option>
+                            <option value="dam">Decametre</option>
+                            <option value="dm">Decimeter</option>
+                            <option value="cm">Centimetres</option>
+                            <option value="mm">Millimetres</option>
+                            <option value="micro_metre">Micrometre</option>
+                            <option value="nM">Nanometer</option>
+                            <option value="pM">Picometre</option>
+                            <option value="in">Inches</option>
+                            <option value="ft">Feet</option>
+                            <option value="yd">Yard</option>
+                            <option value="mi">Mile</option>
+                            <option value="nmi">Nautical mile</option>
+                            <option value="ftm">Fathom</option>
+                            <option value="ch">Chain</option>
+                            <option value="rd">Rod(Pole/Perch)</option>
+                            <option value="lea">League(Land)</option>
+                            <option value="ft_US">Survey foot</option>
+                            <option value="mi_US">Survey mile</option>
+                            <option value="h">Hand</option>
+                            <option value="cubit">Cubit</option>
+                            <option value="span">Span</option>
+                            <option value="passus">Pace(Roman)</option>
+                            <option value="fur">Furlong</option>
+                            <option value="AU">Austronomical Unit</option>
+                            <option value="ly">Light Year</option>
+                            <option value="pc">Parsec</option>
+                        </select>
+                    </span>
+
+                   <button id="btn" onclick="convertLenght()">Convert</button><br>
+
+                   <h3 id="mr">Result:</h3>
+                </div>
+                <div class="mass hide" id="mass">
+                    <h2>Mass Converter</h2>
+                    <h3>Convert</h3>
+                    <span>
+                        <input type="number" name="" id="kgd">
+                        <select name="alpha" id="kga">
+                            <option value="kg">Kilogram</option>
+                            <option value="g">Gram</option>
+                            <option value="mg">milligram</option>
+                            <option value="microgram">microgram</option>
+                            <option value="ng">Nanogram</option>
+                            <option value="t">Tonne(Metric Ton)</option>
+                            <option value="Mg">Megagram</option>
+                            <option value="ct">Carat</option>
+                            <option value="amu">Atomic Mass Unit</option>
+                            <option value="oz">Ounce</option>
+                            <option value="lb">Pound</option>
+                            <option value="st">Stone</option>
+                            <option value="ton_US">Short Ton(US)</option>
+                            <option value="ton_UK">Short Ton(UK)</option>
+                            <option value="gr">Grain</option>
+                            <option value="slug">Slug</option>
+                            <option value="cwt_US">Hundredweight(US)</option>
+                            <option value="cwt_UK">Hundredweight(UK)</option>
+                            <option value="dr">Dram(Avoirdupois)</option>
+                            <option value="dr_ap">Dram(Apothecaries)</option>
+                            <option value="oz_t">Ounce(Troy)</option>
+                            <option value="lb_t">Pound(Troy)</option>
+                        </select>
+                        <span>to</span>
+                        <select name="beta" id="kgb">
+                            <option value="kg">Kilogram</option>
+                            <option value="g">Gram</option>
+                            <option value="mg">milligram</option>
+                            <option value="microgram">microgram</option>
+                            <option value="ng">Nanogram</option>
+                            <option value="t">Tonne(Metric Ton)</option>
+                            <option value="Mg">Megagram</option>
+                            <option value="ct">Carat</option>
+                            <option value="amu">Atomic Mass Unit</option>
+                            <option value="oz">Ounce</option>
+                            <option value="lb">Pound</option>
+                            <option value="st">Stone</option>
+                            <option value="ton_US">Short Ton(US)</option>
+                            <option value="ton_UK">Short Ton(UK)</option>
+                            <option value="gr">Grain</option>
+                            <option value="slug">Slug</option>
+                            <option value="cwt_US">Hundredweight(US)</option>
+                            <option value="cwt_UK">Hundredweight(UK)</option>
+                            <option value="dr">Dram(Avoirdupois)</option>
+                            <option value="dr_ap">Dram(Apothecaries)</option>
+                            <option value="oz_t">Ounce(Troy)</option>
+                            <option value="lb_t">Pound(Troy)</option>
+                        </select>
+                    </span>
+
+                   <button id="btn" onclick="convertMass()">Convert</button><br>
+
+                   <h3 id="kgr">Result:</h3>
+                </div>
+                <div class="volume hide" id="volume">
+                    <h2>Volume Converter</h2>
+                    <h3>Convert</h3>
+                    <span>
+                        <input type="number" name="" id="vd">
+                        <select name="select-from" id="va">
+                            <option value="m3">Cubic meter</option>
+                            <option value="dm3">Cubic decimetre</option>
+                            <option value="cm3">Cubic Centimetres</option>
+                            <option value="mm3">Cubic milli-metres</option>
+                            <option value="km3">Cubic kilometres</option>
+                            <option value="in3">Cubic inch</option>
+                            <option value="ft3">Cubic foot</option>
+                            <option value="yd3">Cubic Yard</option>
+                            <option value="mi3">Cubic mile</option>
+                            <option value="microliter">Microlitre</option>
+                            <option value="L">Litres</option>
+                            <option value="dL">Decilitres</option>
+                            <option value="cL">Centilitre</option>
+                            <option value="fl_oz_US">Fluid ounce(US)</option>
+                            <option value="fl_oz_UK">Fluid ounce(UK)</option>
+                            <option value="cup_US">Cup(US)</option>
+                            <option value="cup_UK">Cup(UK)</option>
+                            <option value="pt_US">Pint(US)</option>
+                            <option value="pt_UK">Pint(UK)</option>
+                            <option value="qt_US">Quart(US)</option>
+                            <option value="qt_UK">Quart(UK)</option>
+                            <option value="gal_US">Gallon(US)</option>
+                            <option value="gal_UK">Gallon(UK)</option>
+                            <option value="bbl_US">Barrel(Oil,US)</option>
+                            <option value="bu_US">Bushel(US)</option>
+                            <option value="bu_UK">Bushel(UK)</option>
+                            <option value="tbsp_US">Tablespoon(US)</option>
+                            <option value="tsp_US">Teaspoon(US)</option>
+                            <option value="drop">Drop</option>
+                            <option value="Board_Foot">Board Foot</option>
+                            <option value="RT">Register Ton(Shipping)</option>
+                        </select>
+                        <span>to</span>
+                        <select name="select-to" id="vb">
+                            <option value="m3">Cubic meter</option>
+                            <option value="dm3">Cubic decimetre</option>
+                            <option value="cm3">Cubic Centimetres</option>
+                            <option value="mm3">Cubic milli-metres</option>
+                            <option value="km3">Cubic kilometres</option>
+                            <option value="in3">Cubic inch</option>
+                            <option value="ft3">Cubic foot</option>
+                            <option value="yd3">Cubic Yard</option>
+                            <option value="mi3">Cubic mile</option>
+                            <option value="microliter">Microlitre</option>
+                            <option value="L">Litres</option>
+                            <option value="dL">Decilitres</option>
+                            <option value="cL">Centilitre</option>
+                            <option value="fl_oz_US">Fluid ounce(US)</option>
+                            <option value="fl_oz_UK">Fluid ounce(UK)</option>
+                            <option value="cup_US">Cup(US)</option>
+                            <option value="cup_UK">Cup(UK)</option>
+                            <option value="pt_US">Pint(US)</option>
+                            <option value="pt_UK">Pint(UK)</option>
+                            <option value="qt_US">Quart(US)</option>
+                            <option value="qt_UK">Quart(UK)</option>
+                            <option value="gal_US">Gallon(US)</option>
+                            <option value="gal_UK">Gallon(UK)</option>
+                            <option value="bbl_US">Barrel(Oil,US)</option>
+                            <option value="bu_US">Bushel(US)</option>
+                            <option value="bu_UK">Bushel(UK)</option>
+                            <option value="tbsp_US">Tablespoon(US)</option>
+                            <option value="tsp_US">Teaspoon(US)</option>
+                            <option value="drop">Drop</option>
+                            <option value="Board_Foot">Board Foot</option>
+                            <option value="RT">Register Ton(Shipping)</option>
+                        </select>
+                    </span>
+                   <button id="btn" onclick="convertVolume()">Convert</button><br>
+
+                   <h3 id="vr">Result:</h3>
+                </div>
+                <div class="temp hide" id="temp">
+                    <h2>Temperature Converter</h2>
+                    <h3>Convert</h3>
+                    <span>
+                        <input type="number" name="" id="kd">
+                        <select name="select-from" id="ka">
+                            <option value="kelvin">kelvin</option>
+                            <option value="celcius">celsius</option>
+                            <option value="fahrenheit">fahrenheit</option>
+                            <option value="rankine">rankine</option>
+                            <option value="reaumur">reaumur</option>
+                            <option value="romer">romer</option>
+                            <option value="delisle">delisle</option>
+                            <option value="newton">newton</option>
+                        </select>
+                        <span>to</span>
+                        <select name="select-to" id="kb">
+                            <option value="kelvin">kelvin</option>
+                            <option value="celcius">celsius</option>
+                            <option value="fahrenheit">fahrenheit</option>
+                            <option value="rankine">rankine</option>
+                            <option value="reaumur">reaumur</option>
+                            <option value="romer">romer</option>
+                            <option value="delisle">delisle</option>
+                            <option value="newton">newton</option>
+                        </select>
+                    </span>
+                   <button id="btn" onclick="convertTemperature()">Convert</button><br>
+
+                   <h3 id="kr">Result:</h3>
+                </div>
+                <div class="energy hide" id="energy">
+                    <h2>Energy Converter</h2>
+                    <h3>Convert</h3>
+                    <span>
+                        <input type="number" name="" id="ed">
+                        <select name="select-from" id="ea">
+                            <option value="J">Joules</option>
+                            <option value="kJ">Kilojoule</option>
+                            <option value="MJ">Megajoule</option>
+                            <option value="GJ">Gigajoule</option>
+                            <option value="erg">Erg</option>
+                            <option value="cal">Calorie(thermochemical)</option>
+                            <option value="kcal">kilocalorie(food calorie)</option>
+                            <option value="cal15">Gram calorie(15℃)</option>
+                            <option value="BTU">British thermal Unit</option>
+                            <option value="th_US">Therm(US)</option>
+                            <option value="th_UK">Therm(UK)</option>
+                            <option value="ftlb_f">Foot-Pound Force</option>
+                            <option value="inlb">Inch-Pound</option>
+                            <option value="eV">ElectronVolt</option>
+                            <option value="keV">KiloelectronVolt</option>
+                            <option value="MeV">MegaelectronVolt</option>
+                            <option value="GeV">GigaelectronVolt</option>
+                            <option value="TeV">TeraelectronVolt</option>
+                            <option value="Wh">Watt-hour</option>
+                            <option value="kWh">kilowatt-hour</option>
+                            <option value="MWh">Megawatt-hour</option>
+                            <option value="t_TNT">Ton of TNT (energy equivalent)</option>
+                            <option value="kt_TNT">Kiloton of TNT</option>
+                            <option value="Mt_TNT">Megaton of TNT</option>
+                            <option value="hph">Horse power-hour</option>
+                            <option value="thm">Thermie</option>
+                            <option value="Ly">Langley</option>
+                            <option value="quad">Quad(US)</option>
+                            <option value="Ep">Planck energy</option>
+                            <option value="Ry">Rydberg</option>
+                        </select>
+                        <span>to</span>
+                        <select name="select-to" id="eb">
+                            <option value="J">Joules</option>
+                            <option value="kJ">Kilojoule</option>
+                            <option value="MJ">Megajoule</option>
+                            <option value="GJ">Gigajoule</option>
+                            <option value="erg">Erg</option>
+                            <option value="cal">Calorie(thermochemical)</option>
+                            <option value="kcal">kilocalorie(food calorie)</option>
+                            <option value="cal15">Gram calorie(15℃)</option>
+                            <option value="BTU">British thermal Unit</option>
+                            <option value="th_US">Therm(US)</option>
+                            <option value="th_UK">Therm(UK)</option>
+                            <option value="ftlb_f">Foot-Pound Force</option>
+                            <option value="inlb">Inch-Pound</option>
+                            <option value="eV">ElectronVolt</option>
+                            <option value="keV">KiloelectronVolt</option>
+                            <option value="MeV">MegaelectronVolt</option>
+                            <option value="GeV">GigaelectronVolt</option>
+                            <option value="TeV">TeraelectronVolt</option>
+                            <option value="Wh">Watt-hour</option>
+                            <option value="kWh">kilowatt-hour</option>
+                            <option value="MWh">Megawatt-hour</option>
+                            <option value="t_TNT">Ton of TNT (energy equivalent)</option>
+                            <option value="kt_TNT">Kiloton of TNT</option>
+                            <option value="Mt_TNT">Megaton of TNT</option>
+                            <option value="hph">Horse power-hour</option>
+                            <option value="thm">Thermie</option>
+                            <option value="Ly">Langley</option>
+                            <option value="quad">Quad(US)</option>
+                            <option value="Ep">Planck energy</option>
+                            <option value="Ry">Rydberg</option>
+                        </select>
+                    </span>
+                   <button id="btn" onclick="convertEnergy()">Convert</button><br>
+
+                   <h3 id="er">Result:</h3>
+                </div>
+            </main>
+            <aside>
+                <button onclick="viewL()">Lenght</button>
+                <button onclick="viewM()">Mass</button>
+                <button onclick="viewV()">Volume</button>
+                <button onclick="viewT()">Temperature</button>
+                <button onclick="viewE()">Energy</button>
+            </aside>
+        </div>
+    </div>
+    <footer>
+        <h3>&copy; <span id="year">1234</span>. Okiemute</h3>
+    </footer>
+<script type="module" src="lenght.js"></script>    
+<script  src="index.js"></script>
+</body>
+</html>
